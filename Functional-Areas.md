@@ -4,7 +4,7 @@ All code base of Mobitile application separated into independent modules called 
 
 Each functional are incapsulated in its own package, for example `com.mobitile.albums` package incapsulates all functionality related to albums and is _Albums_ functional area. 
 
-Functional area following [Layered Architecture](http://sourceforge.net/adobe/cairngorm/wiki/LayeredArchitecture/) divided on architectural layers incapsulated in four possible packages:
+Functional area following [Layered Architecture](layered-architecture) divided on architectural layers incapsulated in four possible packages:
  * `com.mobitile.albums.application`
  * `com.mobitile.albums.domain`
  * `com.mobitile.albums.presentation`
