@@ -12,19 +12,19 @@ Represents User Interface. Responsible for handling User's action and presenting
  * display User info
  * display errors in forms
  * handle click on button and dispatch concrete message to execute command
-Package structure:
-```as3
-presentation - contains Presentation Model classes
-presentation.artwork - 
-presentation.component - contains complex display types that could interacts with User called components (e.g. custom Button, List etc)
-presentation.display - contains simple display types (e.g. custom DisplayObjects)
-presentation.events - contains custom events
-presentation.popup - contains classes for popups
-presentation.renderer - contains classes for List's renderers
-presentation.view - contains complex display types that have dependency on application (e.g. Header, Footer etc)
-presentation.layout - contains layout classes
 
-```
+Package structure:
+* `presentation` - contains Presentation Model classes
+* `presentation.artwork` - 
+* `presentation.component` - contains complex display types that could interacts with User called components (e.g. custom Button, List etc)
+* `presentation.display` - contains simple display types (e.g. custom DisplayObjects)
+* `presentation.events` - contains custom events
+* `presentation.popup` - contains classes for popups
+* `presentation.renderer` - contains classes for List's renderers
+* `presentation.view` - contains complex display types that have dependency on application (e.g. Header, Footer etc)
+* `presentation.layout` - contains layout classes
+
+
 Explicitly interacts with _Application_ layer
 
 ### Application Layer
