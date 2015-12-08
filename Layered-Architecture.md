@@ -1,11 +1,14 @@
 ## Overview
 
-To make code organized MobiTile uses [Layered Architecture](http://sourceforge.net/adobe/cairngorm/wiki/LayeredArchitecture/) and each functional area is divided on four layers:
+To make code organised MobiTile uses [Layered Architecture](http://sourceforge.net/adobe/cairngorm/wiki/LayeredArchitecture/) and each functional area is divided on four layers:
 
+ * `presentation`
  * `application`
  * `domain`
- * `presentation`
  * `infrastructure`
+
+### Config Class
+Each functional area contains `Config` class in its root package, this config class is used to plug functional area into Inversion of Control Context.
 
 ### Presentation Layer
 Represents User Interface. Responsible for handling User's action and presenting application's data and state. Examples of functionality:
