@@ -69,3 +69,4 @@ mobitile-mobile-phone
   Mobitile-app-dev.xml # application descriptor for development releaase
   mobitile-mobile-phone.iml # Intellij IDEA's module settings file
 ```
+The .PNG files follow iOS convention naming for splash screens and should be packaged into application.
