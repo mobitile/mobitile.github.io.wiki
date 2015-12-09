@@ -1,6 +1,6 @@
 # Project Structure
 
-Since Mobitile should be available for multiple platforms its code is divided by _Organisational Modules_ (not to confuse with _Functional Modules_). Each such module is separate project in therms of Eclipse, or module in therms of Intellij IDEA:
+Since Mobitile should be available for multiple platforms its code is divided by _Organisational Modules_ (not to confuse with _Functional Modules_ that described in [Functional Areas](Functional-Areas). Each such module is separate project in therms of Eclipse, or module in therms of Intellij IDEA:
  * `mobitile` - contains about 99% of code at this moment, implements all business logic and common solutions
  * `mobitile-assets` - contains sources for artwork such as theme skins and icons
  * `mobitile-mobile` - inherits `mobitile` and contains code specific for mobile platform
