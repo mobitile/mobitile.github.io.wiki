@@ -10,6 +10,8 @@ assumed modules, that are not implemented yet:
  * `mobitile-mobile-tablet` - for _Tablet_ mobile resolution
  * `mobitile-desktop` - for desktops
 
+Also there is a set of libraries that are not directly depending on Mobitile, but SHOULD or COULD be linked as module for compile time. All of them are described in [Dependencies](Dependencies) page.
+
 ## mobitile
 Library module, this is base organisational module for the project, it implements all common functionality when other modules just adopt application for requirements of end platform. It has the follow structure:
 ```shell
