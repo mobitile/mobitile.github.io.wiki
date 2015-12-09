@@ -1,6 +1,6 @@
 As almost all projects MobiTile depends on the other libraries. There are three types of such libraries, first one includes libraries that were created separately on MobiTile and are used as is, e.g. starling or feathers (let's call them _Original Libraries_), seconds one includes libraries that were adopted to be compatible with MobiTile (let's call them _Adopted Libraries_) and third type includes libraries that were created during working on MobiTile project (_Newcomer Libraries_).
 
-The project settings of MobiTile assume that some of these libraries are linked as module in compile time. It means that the source code of such library should be downloaded and the library is added as module into project. Each such library in this page marked as _SHOULD be linked as module in compile time_, other libraries _COULD be linked as module in compile time_ but it is not necessary.
+The project settings of MobiTile assume that some of these libraries are linked as module in compile time. It means that the source code of such library should be downloaded and the library is added as module into project. Each such library in this page marked as _SHOULD be linked as module in compile time_, some other libraries _COULD be linked as module in compile time_ but it is not necessary.
 
 For MobiTile project some of these libraries should be linked as module in compile-
 
