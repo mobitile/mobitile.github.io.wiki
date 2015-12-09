@@ -12,7 +12,7 @@ Functional area following [Layered Architecture](layered-architecture) divided o
  * `com.mobitile.albums.presentation`
  * `com.mobitile.albums.infrastructure`
 
-Also each functional area contains `Config.as` class in its root package (e.g. `com.mobitile.albums.ConfigAlbums.as) that provides [Inversion Of Control Container](https://en.wikipedia.org/wiki/Inversion_of_control) with instances that should be available for [Injection](https://en.wikipedia.org/wiki/Dependency_injection). Also it declares commands and interceptors, that more related to [Parsley Framework](parsley-framework).
+Also each functional area contains `Config.as` class in its root package (e.g. `com.mobitile.albums.ConfigAlbums.as`) that provides [Inversion Of Control Container](https://en.wikipedia.org/wiki/Inversion_of_control) with instances that should be available for [Injection](https://en.wikipedia.org/wiki/Dependency_injection). Also it declares commands and interceptors, that more related to [Parsley Framework](parsley-framework).
 
 ### Functional Areas in MobiTile
 
