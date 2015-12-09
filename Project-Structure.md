@@ -11,7 +11,7 @@ assumed modules, that are not implemented yet:
  * `mobitile-desktop` - for desktops
 
 ## mobitile
-This is base organisational module for the project, it implements all common functionality when other modules just adopt application for requirements of end platform. It has the follow structure:
+Library module, this is base organisational module for the project, it implements all common functionality when other modules just adopt application for requirements of end platform. It has the follow structure:
 ```shell
 mobitile
   +-ane # folder containing all AIR Native Extension used by project
@@ -28,21 +28,44 @@ mobitile
   metadata-parsley-additional.xml
   metadata-parsley-core.xml
   metadata-spicelib-xml-mapping.xml
-  mobitile.iml # Intellij IDEA's project file
+  mobitile.iml # Intellij IDEA's module settings file
 ```
 The XML files in the root of module define additional compiler options usually custom metadata and should be passed to compiler through `-load-config+=` directive.
 
 ## mobitile-assets
-Contains artwork and design sources files and has next structure:
+Library module that contains artwork and design sources files and has next structure:
 ```shell
 mobitile-assets
   +-assets # contains non-theme artwork such as icons for files
   +-theme # contains theme source files e.g. used for skins
-  mobitile-assets.iml # Intellij IDEA's project file
+  mobitile-assets.iml # Intellij IDEA's module settings file
 ```
 
 ## mobitile-mobile
-Contains classes that specific for mobile platforms and has next simple structure:
+Library module that contains classes that specific for mobile platforms and has next simple structure:
+```shell
 mobitile-mobile
-  +-src
-  mobitile-mobile.iml
+  +-src # contains source code
+  mobitile-mobile.iml # Intellij IDEA's module settings file
+```
+
+## mobitile-mobile-phone
+Application module that used to build application for mobile _Phone_ devices. Has next structure:
+```shell
+mobitile-mobile-phone
+  +-src # contains source code specific for Phone usual Screen implementations
+  Default@2x.png
+  Default-375w-667h@2x.png
+  Default-375w-667h-Landscape@2x.png
+  Default-414w-736h@3x.png
+  Default-414w-736h-Landscape@3x.png
+  Default-568h@2x.png
+  Default-Landscape.png
+  Default-Landscape@2x.png
+  Default-Portrait.png
+  Default-Portrait@2x.png
+  Mobitile-app.xml # application descriptor for production
+  Mobitile-app-adhoc.xml # application descriptor for adhoc distribution
+  Mobitile-app-dev.xml # application descriptor for development releaase
+  mobitile-mobile-phone.iml # Intellij IDEA's module settings file
+```
