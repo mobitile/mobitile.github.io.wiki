@@ -1,3 +1,7 @@
+## Dependency Injection
+This is very common and well-known pattern it helps build extensible application, in MobiTile dependency injection is implemented through Parsley's Inversion of Control Container. In brief each functional area defines one special class called Config that contains all that need to be available for injection, then these Config classes are registered in Parsley by passing their instance during building Parsley' Context. Now when these classes are registered in Context the instances they define are available for injection. Note that injection is available only for instances that are in Context too. 
+
+
 ## Command
 The Command pattern is main implementation for Application layer. It is useful when need to incapsulate some functionality and make possibility to use it in the future. Note that in MobiTile Commands pattern is implemented
 through [spicelib-commands](https://github.com/rozd-spicefactory/spicelib-commands) library and follows convention it defines. So Command SHOULD contain public method `public function execute():*` where functionality is performed, and COULD contain public variable `public var callback:Function;` for asynchronous commands. For more information see documentation of the Parsley Framework.
