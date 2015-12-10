@@ -1,0 +1,25 @@
+## Command
+The Command pattern is main implementation for Application layer. It is useful when need to incapsulate some functionality and make possibility to use it in the future. Note that in MobiTile Commands pattern is implemented
+through [spicelib-commands](https://github.com/rozd-spicefactory/spicelib-commands) library and follows convention it defines. So Command SHOULD contain public method `public function execute():*` where functionality is performed, and COULD contain public variable `public var callback:Function;` for asynchronous commands. For more information see documentation of the Parsley Framework.
+
+This pattern includes three actors - `Message`, `Command` and `Interceptor`
+ * `Message` - the simple data-transfer object that used to trigger specified one or more Commands, it can contains data that can be used by Command;
+ * `Command` - the implementation of Command, usually in MobiTile it calls correspond method of `Domain` and handles of its result.
+ * `Interceptor` - this class can intercepts message before corresponded Commands are triggered and can delay or interrupt them, it is useful for Commands used for delete, in this case Intercepter can ask User if he/she definitely want to remove some thing and if he/she answers YES the Command is performed and interrupted for NO.
+
+To bound these three classes together these three classes should be registered in Parsley' Context. There are various ways for this, but in MobiTile next is common (let's see `SettingsFeedsRemoveCommand` command):
+ * register Command in Config class:
+```as3
+public var settingsFeedsRemoveCommand:RootConfigurationElement = MappedCommands.map().command(SettingsFeedsRemoveCommand).build();
+```
+ * register Interceptor in Config:
+```as3
+public var settingsFeedsRemoveInterceptor:SettingsFeedsRemoveInterceptor = new SettingsFeedsRemoveInterceptor();
+```
+ * then in some place in application call Parsley's message dispatcher passing instance of the Message to it:
+```as3
+[MessageDispatcher]
+public var dispatch:Function;
+
+dispatch(new SettingsFeedsRemoveMessage(settings.selectedFeeds));
+```
