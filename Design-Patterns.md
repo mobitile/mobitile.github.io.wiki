@@ -1,6 +1,10 @@
 ## Dependency Injection
-This is very common and well-known pattern it helps build extensible application, in MobiTile dependency injection is implemented through Parsley's Inversion of Control Container. In brief each functional area defines one special class called Config that contains all that need to be available for injection, then these Config classes are registered in Parsley by passing their instance during building Parsley' Context. Now when these classes are registered in Context the instances they define are available for injection. Note that injection is available only for instances that are in Context too. 
-
+This is very common and well-known pattern it helps build extensible application, in MobiTile dependency injection is implemented through Parsley's Inversion of Control Container. In brief each functional area defines one special class called Config that contains all that need to be available for injection, then these Config classes are registered in Parsley by passing their instance during building Parsley' Context. Now when these classes are registered in Context the instances they define are available for injection. Note that injection is available only for instances that are in Context too. Once dependency and dependant both are in Context it is possible to resolve dependency using `[Inject]` metadata tag:
+```as3
+[Inject]
+public var albums:Albums;
+```
+For more info see Parsley's [documentation](http://www.spicefactory.org/parsley/docs/3.0/manual/)
 
 ## Command
 The Command pattern is main implementation for Application layer. It is useful when need to incapsulate some functionality and make possibility to use it in the future. Note that in MobiTile Commands pattern is implemented
