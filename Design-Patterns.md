@@ -31,3 +31,13 @@ public var dispatch:Function;
 
 dispatch(new SettingsFeedsRemoveMessage(settings.selectedFeeds));
 ```
+
+## Presentation Model
+One of many patterns for working with `Views` in MobiTile each screen and some of popup has its own Presentation Model counterpart. This classes ends by _PM_ suffix, for example `DasboardPM` is Presentation Model for `DashboardScreen` screen. Presentation Model classes represent behaviour and state of corresponded view, [this](http://blogs.adobe.com/paulw/archives/2007/10/presentation_pa_3.html) more about that. In brief PM binds view with other system.
+
+## Contracting Design
+It means approach when Interface is building block for the design and Class that implements it just a particular case of implementation. Let's see `Services` as example, Service is a common implementation for _Infrastructure_ layer and it is just Interface. Each `Service` defines a contract for concrete area of responsibility. For example, `FeedbackService` defines contract for feedback responsibility and has two methods `function log():Promise` and function `crashReport():Promise;` in application we use this Service for design without knowing implementation details. Implementation comes to play in only one place in Config file:
+```as3
+public var feedbackService:FeedbackServiceImpl = new FeedbackServiceImpl();
+```
+It makes application be independed from implementation that makes it more extensible.
